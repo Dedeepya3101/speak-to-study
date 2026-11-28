@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Speak-to-Study — Voice-First Revision & Viva Companion</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div>
+          <span class="badge">Voice-First Study & Viva Companion</span>
+          <h1>Speak-to-Study</h1>
+          <p class="subtitle">
+            Ask questions aloud from your study notes in Indian English or mixed
+            phrasing—hands-free.
+          </p>
+        </div>
+        <div id="modeBanner" class="status-pill">Checking mode...</div>
+      </header>
+
+      <section class="card voice-card">
+        <div class="controls-row">
+          <button id="micBtn" class="btn btn-primary" type="button">
+            Start Speaking
+          </button>
+          <button id="stopBtn" class="btn btn-secondary" type="button">
+            Stop Audio
+          </button>
+          <label class="toggle-label">
+            <input type="checkbox" id="vivaToggle" checked />
+            <span>Include Viva Follow-Up</span>
+          </label>
+        </div>
+
+        <p id="micStatus" class="mic-status">
+          Ready. Click "Start Speaking" and ask about any topic in your notes.
+        </p>
+
+        <div class="fallback-input-row">
+          <input
+            id="textQuery"
+            type="text"
+            placeholder="Or type/edit a query (e.g., Explain deadlock coffman conditions)"
+          />
+          <button id="askBtn" class="btn btn-dark" type="button">Ask</button>
+        </div>
+
+        <div class="chips" id="quickChips">
+          <button class="chip" data-q="Explain deadlock and Coffman conditions">
+            Deadlock
+          </button>
+          <button
+            class="chip"
+            data-q="How does Banker's algorithm avoid deadlock?"
+          >
+            Banker's Algorithm
+          </button>
+          <button class="chip" data-q="Explain 1NF 2NF 3NF normalization">
+            DBMS Normalization
+          </button>
+          <button class="chip" data-q="Difference between TCP and UDP">
+            TCP vs UDP
+          </button>
+          <button
+            class="chip"
+            data-q="What is overfitting in machine learning?"
+          >
+            Overfitting
+          </button>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h2>Spoken Answer & Viva Prompt</h2>
+          <div id="matchedTag" class="topic-tag">
+            Waiting for your voice query...
+          </div>
+          <p id="answerBox" class="answer-text">
+            Your grounded explanation will appear here and play aloud
+            automatically.
+          </p>
+          <div id="vivaBox" class="viva-box hidden">
+            <strong>Viva Follow-Up Question:</strong>
+            <p id="vivaText"></p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Study Notes Context</h2>
+          <p class="hint">
+            Upload a PDF, import a public Google Drive/Docs link, or paste notes
+            below:
+          </p>
+
+          <div class="import-box">
+            <div class="import-row">
+              <input type="file" id="pdfInput" accept=".pdf,application/pdf" />
+              <button
+                id="uploadPdfBtn"
+                class="btn btn-secondary btn-sm"
+                type="button"
+              >
+                Load PDF
+              </button>
+            </div>
+
+            <div class="import-row">
+              <input
+                type="url"
+                id="driveUrlInput"
+                placeholder="Paste public Google Doc or Drive PDF link..."
+              />
+              <button
+                id="importDriveBtn"
+                class="btn btn-secondary btn-sm"
+                type="button"
+              >
+                Fetch Link
+              </button>
+            </div>
+            <p id="importStatus" class="import-status"></p>
+          </div>
+
+          <textarea
+            id="customNotes"
+            rows="7"
+            placeholder="Loaded PDF/Drive text appears here—or paste your own notes (separate topics with a blank line)..."
+          ></textarea>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

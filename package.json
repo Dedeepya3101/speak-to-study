@@ -1,0 +1,14 @@
+{
+  "name": "speak-to-study",
+  "version": "1.0.0",
+  "description": "Voice-first study and viva revision prototype for Indian students",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.5.0",
+    "pdf-parse": "^1.1.1"
+  }
+}

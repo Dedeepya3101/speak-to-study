@@ -1,0 +1,88 @@
+[
+  {
+    "id": "os-deadlock",
+    "subject": "Operating Systems",
+    "topic": "Deadlock and Four Coffman Conditions",
+    "keywords": [
+      "deadlock",
+      "coffman",
+      "mutual exclusion",
+      "hold and wait",
+      "no preemption",
+      "circular wait",
+      "stuck",
+      "process"
+    ],
+    "summary": "A deadlock happens when two or more processes wait forever for resources held by each other. Four conditions must hold simultaneously: Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait.",
+    "vivaQuestion": "Can a deadlock occur if we break just one of the four Coffman conditions, such as Circular Wait? Explain briefly."
+  },
+  {
+    "id": "os-bankers",
+    "subject": "Operating Systems",
+    "topic": "Banker's Algorithm for Deadlock Avoidance",
+    "keywords": [
+      "banker",
+      "bankers",
+      "avoidance",
+      "safe state",
+      "unsafe",
+      "allocation",
+      "need",
+      "available"
+    ],
+    "summary": "Banker's Algorithm checks whether granting a resource request keeps the system in a safe state. It computes Need equal to Max minus Allocation and verifies a safe execution sequence exists before allocating.",
+    "vivaQuestion": "Does an unsafe state in Banker's Algorithm always mean the system is currently deadlocked?"
+  },
+  {
+    "id": "dbms-normalization",
+    "subject": "DBMS",
+    "topic": "Database Normalization (1NF, 2NF, 3NF)",
+    "keywords": [
+      "normalization",
+      "1nf",
+      "2nf",
+      "3nf",
+      "normal form",
+      "redundancy",
+      "dependency",
+      "partial",
+      "transitive"
+    ],
+    "summary": "Normalization organizes tables to reduce data redundancy and anomalies. 1NF requires atomic values, 2NF removes partial dependencies on composite keys, and 3NF removes transitive dependencies.",
+    "vivaQuestion": "What specific type of dependency does Third Normal Form remove compared to Second Normal Form?"
+  },
+  {
+    "id": "cn-tcp-udp",
+    "subject": "Computer Networks",
+    "topic": "TCP versus UDP",
+    "keywords": [
+      "tcp",
+      "udp",
+      "transport",
+      "handshake",
+      "connection",
+      "reliable",
+      "streaming",
+      "packets"
+    ],
+    "summary": "TCP is connection-oriented and reliable using a three-way handshake, acknowledgments, and retransmissions. UDP is connectionless and faster with lower overhead, ideal for live video or voice calls.",
+    "vivaQuestion": "Why do real-time voice and video apps usually prefer UDP over TCP despite packet loss?"
+  },
+  {
+    "id": "aiml-overfitting",
+    "subject": "Machine Learning",
+    "topic": "Overfitting and Regularization",
+    "keywords": [
+      "overfitting",
+      "underfitting",
+      "regularization",
+      "l1",
+      "l2",
+      "dropout",
+      "variance",
+      "generalize"
+    ],
+    "summary": "Overfitting occurs when a model memorizes training data and noise, achieving high training accuracy but poor test accuracy. Regularization techniques like L1, L2, dropout, and early stopping improve generalization.",
+    "vivaQuestion": "How do you spot overfitting when comparing training loss and validation loss curves?"
+  }
+]
